@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>信息雷达 · 每日简报</title>
+<meta name="description" content="每天早上七点，四条线：AI 快讯、技术深度、投资简报、副业与创作。每条打分、核实、附原文链接。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1>信息雷达</h1>
+    <p class="tagline">每天早上七点，四条线扫一遍：AI 快讯 · 技术深度 · 投资简报 · 副业与创作。每条打分、核实、附原文链接。</p>
+    <div class="controls">
+      <nav class="tracks" id="trackNav">
+        <button data-track="all" class="active">全部</button>
+        <button data-track="ai">AI 快讯</button>
+        <button data-track="tech">技术深度</button>
+        <button data-track="invest">投资简报</button>
+        <button data-track="side">副业与创作</button>
+      </nav>
+      <div class="tools">
+        <select id="dateSelect" aria-label="选择日期"></select>
+        <input id="searchInput" type="search" placeholder="搜索标题和摘要…" aria-label="搜索">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="daySummary" class="day-summary"></section>
+  <section id="items" class="items"></section>
+  <p id="empty" class="empty" hidden>这一天这个分类下没有条目，换个日期或清空搜索试试。</p>
+  <nav class="pager">
+    <button id="prevDay">← 前一天</button>
+    <button id="nextDay">后一天 →</button>
+  </nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>信息雷达 · 每日简报。收录标准：评分 7 分及以上、数字核实过、带可打开的原文链接；二手数字标注「未核实」。</p>
+    <p>投资简报只整理公开信息，不针对任何个人，不构成任何投资建议。</p>
+    <p>站长 <a href="https://x.com/idsahm" target="_blank" rel="noopener">@idsahm</a></p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
