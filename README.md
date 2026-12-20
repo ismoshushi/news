@@ -11,6 +11,7 @@
 - `index.html` — 页面入口
 - `assets/style.css` / `assets/app.js` — 样式与交互（四线筛选、日期切换、搜索）
 - `data/briefings.json` — 全部简报数据，按日期倒序
+- `dalao/` — 投资大佬跟踪资料归档（按大佬分目录，暂不接入网页，详见 `dalao/README.md`）
 
 ## 本地预览
 

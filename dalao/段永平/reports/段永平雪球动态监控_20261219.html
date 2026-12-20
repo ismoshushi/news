@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>段永平雪球动态监控周报 2026-12-19</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1f2329;--muted:#646a73;--line:#e5e6eb;--red:#c62828;--redbg:#fff1f0;--green:#1b7f48;--greenbg:#eef8f2;--blue:#1d4ed8;--bluebg:#eef4ff;--amber:#9a6700;--amberbg:#fff8e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}h1{font-size:28px;margin:0 0 6px}h2{font-size:20px;margin:34px 0 14px;padding-left:10px;border-left:4px solid var(--blue)}h3{font-size:16px;margin:20px 0 8px}
+.sub{color:var(--muted);font-size:13px}.notice{background:var(--amberbg);border:1px solid #f0d890;border-radius:10px;padding:12px 14px;margin:16px 0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.kpi .n{font-size:26px;font-weight:700}.kpi .l{color:var(--muted);font-size:13px}.up{color:var(--red)}.down{color:var(--green)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}.panel p{margin:6px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:13px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:#f2f3f5;white-space:nowrap}td:nth-child(2){min-width:240px}td:nth-child(3){min-width:300px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}.card-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.time{font-weight:600;color:#2f3439}.badge{font-size:12px;padding:2px 8px;border-radius:99px}.signal{background:var(--redbg);color:var(--red)}.chat{background:var(--bluebg);color:var(--blue)}.life{background:var(--greenbg);color:var(--green)}
+.quote{margin:8px 0 6px;white-space:pre-wrap;background:#fafbfc;border-left:3px solid #c9cdd4;padding:8px 10px;border-radius:0 6px 6px 0}.read{margin:6px 0}.src{font-size:12px}
+.tag{display:inline-block;padding:1px 7px;border-radius:5px;margin-right:6px;font-size:12px}.tag-red{background:var(--redbg);color:var(--red)}.tag-green{background:var(--greenbg);color:var(--green)}.tag-blue{background:var(--bluebg);color:var(--blue)}.tag-amber{background:var(--amberbg);color:var(--amber)}
+ol,ul{padding-left:22px}li{margin:6px 0}.foot{color:var(--muted);font-size:12px;margin-top:32px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:680px){.wrap{padding:18px 12px 40px}h1{font-size:23px}table{font-size:12px}th,td{padding:6px}}
+</style></head><body><div class="wrap">
+<h1>段永平雪球动态监控周报</h1>
+<div class="sub">监控区间：2026-12-12 09:13 ~ 2026-12-19 09:12（GMT+8） ｜ 生成时间：2026-12-19 09:12（GMT+8） ｜ 账号：大道无形我有型（user_id 1247347556，粉丝约 154.8 万 / 关注 183）</div>
+
+<div class="notice"><b>抓取说明：</b>本周本机三条通道<b>全部被雪球 TLS 层拦截</b>——通道A（API）浏览器内 fetch 连续失败、通道B（curl 主页）ERR_CONNECTION_CLOSED、通道C（本地 Chromium/Chrome 真实渲染）同样 ERR_CONNECTION_CLOSED（对照网络正常，判定为雪球针对本机出口 IP 的拦截，与 11-21 情况一致）。已降级为 <b>WebFetch（服务端抓取，不受本机 IP 拦截）+ WebSearch 多源媒体交叉核实</b>，拿到了本周关键发言的原文与精确时间（含"修改于/发布于"截图级时间戳）。<b>区间缺口：</b>12-17 至 12-19 公开归档尚未覆盖，媒体可核实的发言截至 12-16（苹果条日期存疑）；如后续有更新以下周报告为准。<b>已剔除两条不可信旧闻：</b>AAStocks"持股升至 7.65%/卖 SpaceX put"实为往期旧闻重推、"近期观点梳理"含未来日期（12-21/22）属拼凑，均未采信。</div>
+
+<div class="grid">
+<div class="kpi"><div class="n up">9</div><div class="l">本周新增原创/回应帖（CSV）</div></div>
+<div class="kpi"><div class="n up">9</div><div class="l">本周新增互动发言（CSV）</div></div>
+<div class="kpi"><div class="n">0</div><div class="l">本周新披露的真实买卖/期权操作</div></div>
+<div class="kpi"><div class="n up">1</div><div class="l">本周主题：英伟达期权教学 + 亲自辟谣</div></div>
+</div>
+
+<h2>一、核心信号速览</h2>
+<div class="panel">
+<p><span class="tag tag-red">本周最强信号</span><b>12-15 亲自辟谣：</b>网传"段永平卖出 1000 份 NVDA 120 美元 put、权利金 202.6 万美元"被他本人明确否认——"我这里只是想说明卖 put 是怎么回事，<b>没有我做了这个 deal 的意思，也没有任何觉得可以做这个 deal 的意思</b>"。这是一次罕见的"教学示例被误读为真实交易"的亲自澄清。<b>结论：本周没有任何真实买卖或期权操作披露。</b></p>
+<p><span class="tag tag-red">英伟达态度</span><b>12-12 / 12-13 积极表态：</b>翻出两年前 NVDA"买正股+卖 call"旧帖复盘——92.5 成本、120 被 call 走、赚 27.5/股（29.7%/年），并首次明确<b>投资回报期待值 12–15%/年</b>；12-13 见 NVDA 回到关注价位称"多爽啊，又可以再来一轮了"。表达的是<b>意愿与方法论</b>，不是已下单。</p>
+<p><span class="tag tag-blue">泡泡玛特</span><b>两条回复，均强调长期主义：</b>"聊天还能聊得过 AI？"（质疑 AI 陪伴产品设想）、"一个季度一个季度看你得多累啊？！"（回应逐季看多）。<b>未对基本面表态、无买卖</b>——延续其"不想再回答泡泡玛特"的态度。</p>
+<p><span class="tag tag-amber">苹果（日期存疑）</span><b>"这个价位不便宜，不想买，卖了又不知道买啥更好，这是不停卖 call 的原因"</b>——来自媒体二手整理，时间线存疑，仅供参考；口径与此前一致，非本周新操作。</p>
+<p><b>本周没有：</b>泡泡玛特/苹果/美光/SpaceX/Circle/OXY/茅台的新买卖或期权操作披露；茅台无新表态。</p>
+</div>
+
+<h2>二、持仓迁移逻辑（延续跟踪，非本周新增交易）</h2>
+<div class="panel">
+<ol>
+<li><b>神华 → 泡泡玛特：</b>2026-05 起清神华、资金转向泡泡玛特（09992）；08-22 亲口承认巡店，10 月海外门店/产品/IP 持续观察。本周仅"别逐季看""AI 陪伴质疑"两条，无新增交易。</li>
+<li><b>苹果 → 泡泡玛特（卖 Call 收权利金）：</b>07-19"收卖 Call 的钱买点泡泡玛特"完成资金迁移链披露。本周苹果"继续卖 call"（日期存疑）延续期权管理持仓逻辑，<b>但未披露用权利金加仓泡泡玛特</b>。</li>
+<li><b>美光 MU 卖 put/call 拉抽屉：</b>08-15 一个月超 10% premium；08-19"卖 put 是保险公司/赌场"，靠对生意的理解控制赔率；历史口径一年多来回赚 120+ 美元/股。<b>本周无美光表态</b>（12-15 的 put 标的是英伟达，且被本人否认）。</li>
+<li><b>英伟达 NVDA（本周焦点）：</b>持仓主线是 2025 年"92.5 买正股 + 卖 120 call"已兑现（29.7%/年）。本周两度表达"意愿"，12-15 晒卖 put 教学后<b>亲自辟谣非真实交易</b>——市场一度误读为其重启 NVDA 建仓，属假信号。</li>
+<li><b>持仓结构佐证：</b>Q3 13F（苹果 41.07% / BRK.B 24.21% / 拼多多 12.69% / 特斯拉 8.42%）——苹果+巴菲特仍是主力；Q3 已清仓英伟达正股（-63%）、新建 SpaceX 观察仓。本周无 13F 更新。</li>
+</ol>
+</div>
+
+<h2>三、原创发言时间线（原文 + 解读）</h2>
+<article class="card"><div class="card-meta"><span class="time">2026-12-16（日期存疑·媒体二手整理）</span><span class="badge signal">观点/信号</span></div><p class="quote">回复网友苹果持仓：这个价位不便宜，我确实不想买，但卖了又不知道买啥更好，这也是我在不停卖call的原因。</p><p class="read"><b>解读：</b>延续"苹果估值偏高→继续卖 call 管理持仓"的一贯逻辑，与 7 月"被 call 走一些→买短债、这个价位不太想买"口径一致。<b>注意：</b>该句来自媒体二手整理，同篇梳理含未来日期（12-21/22）内容、时间线混乱，确切时间未能在公开原帖核实，仅供参考；本周无苹果真实买卖披露。</p><a class="src" href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-15 12:37:33</span><span class="badge signal">观点/泡泡玛特</span><span class="src"> · 媒体截图核实</span></div><p class="quote">一个季度一个季度看你得多累啊？！</p><p class="read"><b>解读：</b>回应网友"小鸟投研"长篇看多泡泡玛特（四季度旺季、纽约第五大道旗舰店、美国门店明年 63→113 家、回购）。以"逐季看你得多累"表达其一贯长期主义、拒绝短期业绩追踪，未对基本面进一步表态，<b>无买卖披露</b>。</p><a class="src" href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-15 12:35</span><span class="badge chat">互动/方法论</span></div><p class="quote">这么理解对吗？这种提问是会被muse屏蔽的。你需要的是自己想明白这个问题。</p><p class="read"><b>解读：</b>回应网友长篇自述"商业模式=差异化能否长期维持"。拒绝对概念做背书，强调"自己想明白"——与其"不替别人思考、能力圈有限"的沟通边界一致。</p><a class="src" href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-15 09:52:37</span><span class="badge signal">重磅/辟谣</span><span class="src"> · 媒体截图核实</span></div><p class="quote">我这里只是想说明卖put是怎么回事，没有我做了这个deal的意思，也没有任何觉得可以做这个deal的意思。</p><p class="read"><b>本周最重要信号。</b>网传"段永平卖出 1000 份 NVDA 120 美元 put"被他本人明确否认——卖 put 晒单<b>仅为教学示例，不代表已下单、也不代表推荐参与</b>。这是他罕见的针对"被误读为真实交易"的亲自辟谣。投资者切勿据以判断其建仓或跟风。</p><a class="src" href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-15 09:50</span><span class="badge chat">互动/泡泡玛特</span></div><p class="quote">聊天还能聊得过AI？</p><p class="read"><b>解读：</b>回应网友建议泡泡玛特开发"能持续对话、可记忆昨天"的 AI 陪伴产品。以反问质疑人与 AI 聊天的价值，延续其对 AI 应用"收集信息可以、替代分析不行"的审慎态度，未给出投资立场，无买卖。</p><a class="src" href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-15 07:42</span><span class="badge signal">观点/期权教学</span><span class="src"> · 媒体截图核实</span></div><p class="quote">晒英伟达卖put成交单：卖出1000份2027-12-17到期、行权价120美元的put，成交价20.26美元，权利金202.6万美元，被行权成本99.74美元/股；并晒美债订单(面值1000万/2027-11-26到期/价格95.715/YTM4.671%)，问&quot;这个买入价是多少？&quot;，补充&quot;现在一年的t-bill是4.7%&quot;。</p><p class="read"><b>解读：</b>展示"卖 put + 美债担保"的带补贴限价买单结构：被行权净成本 99.74 美元/股，叠加美债利息约 4.28 美元/股后降至约 95.46 美元/股；若未行权则年化约 25.6%。<b>但他 09:52 已明确澄清此为教学示例、非本人交易</b>——详见辟谣卡，切勿据以为其建仓。</p><a class="src" href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-14 06:17</span><span class="badge life">生活帖</span></div><p class="quote">只是希望找到一个相处愉快、既能 deep talk，又能一起吃喝玩乐，彼此尊重、相互扶持的人。但越来越发现似乎连找到一个能聊到一起的人都很困难。这个要求难度非常非常高！</p><p class="read"><b>解读：</b>回应 34 岁女性网友"坚持做对的事与生育时间窗冲突如何取舍"。人生/择偶话题，与投资无关，按规则全量保留。</p><a class="src" href="https://xueqiu.com/1247347556/420876733" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-13 15:02</span><span class="badge signal">观点/英伟达</span></div><p class="quote">回复@动人的赚钱小海螺: 多爽啊，又可以再来一轮了！//NVDA居然回到这个价位附近了</p><p class="read"><b>解读：</b>对 NVDA 回到其关注价位的积极表态，暗示愿意在此价位再做一轮期权布局。<b>需结合 12-15 辟谣理解</b>——表达"机会来了"的意愿 ≠ 已实际下单。</p><a class="src" href="https://xueqiu.com/1247347556/420849405" target="_blank" rel="noopener">原文 ↗</a></article><article class="card"><div class="card-meta"><span class="time">2026-12-12 14:22</span><span class="badge signal">观点/复盘</span><span class="src"> · 转66 / 评4</span></div><p class="quote">哈，一晃快两年了。//其实很简单：92.5一股买入，如果到期日那天涨到120块就被卖掉了，不然就拿着。卖掉的结果是赚了27.5/股，29.7%/年。NVDA这家公司其实很厉害，这个价钱我敢拿着，但29.7%的年回报率我也接受。我对投资的期待值大概12-15%我就可以满意了。</p><p class="read"><b>解读：</b>翻出两年前（2025-03）NVDA"买正股+卖 call"旧帖复盘：92.5 买入、120 被 call 走、赚 27.5/股（29.7%/年）。强调<b>关键是 92.5 这个价格是否够便宜、取决于对生意的理解</b>；并首次明确其<b>投资回报期待值为 12–15%/年</b>——这是理解他"卖 put/call 收权利金"策略目标的重要量化锚点。转 66 / 评 4。</p><a class="src" href="https://xueqiu.com/1247347556/420804727" target="_blank" rel="noopener">原文 ↗</a></article>
+<div class="notice"><b>互动数口径：</b>仅 420804727（12-12 NVDA 复盘帖，转 66 / 评 4）可确认本体互动数；其余为媒体核实帖，雪球前端未暴露本体赞/评/转，按既定规则 CSV 填 0，不把上游引用帖数据算到本人帖上。</div>
+
+<h2>四、英伟达期权教学 + 辟谣（本周重点专表）</h2>
+<div class="panel">
+<p>本周围绕英伟达期权的信息容易被误读，用下表厘清"真实历史交易 / 教学示例 / 本人表态"三者边界：</p>
+<table><thead><tr><th>时间</th><th>事项</th><th>关键数字</th><th>性质判定</th></tr></thead><tbody>
+<tr><td>2025-03（旧帖，12-12 复盘）</td><td>买正股 + 卖 120 call</td><td>92.5 买入 / 120 被 call 走 / 赚 27.5 股（29.7%/年）</td><td><span class="tag tag-red">已兑现的真实交易</span></td></tr>
+<tr><td>2026-12-12 14:22</td><td>翻旧帖复盘，明确回报期待值</td><td>"期待值 12–15%/年就满意"</td><td><span class="tag tag-blue">方法论表态</span></td></tr>
+<tr><td>2026-12-13 15:02</td><td>见 NVDA 回到关注价位</td><td>"多爽啊，又可以再来一轮了"</td><td><span class="tag tag-blue">意愿表态，非下单</span></td></tr>
+<tr><td>2026-12-15 07:42</td><td>晒卖 put 成交单 + 美债订单</td><td>1000 份 put / 行权价 120 / 权利金 20.26 / 净成本 99.74→约 95.46</td><td><span class="tag tag-amber">教学示例</span></td></tr>
+<tr><td>2026-12-15 09:52</td><td>本人亲自澄清</td><td>"没有我做了这个 deal 的意思，也没有任何觉得可以做这个 deal 的意思"</td><td><span class="tag tag-red">辟谣：非真实交易、非推荐</span></td></tr>
+</tbody></table>
+</div>
+
+<h2>五、互动增量区块（评论区/回复）</h2>
+<table><thead><tr><th>发布时间</th><th>原文/标题</th><th>观点摘要</th><th>类型</th><th>链接</th></tr></thead>
+<tbody><tr><td>2026-12-16(日期存疑，媒体二手整理)</td><td>苹果：这个价位不便宜，我确实不想买，但卖了又不知道买啥更好，这也是我在不停卖call的原因。</td><td>关键观点(苹果，日期存疑)：延续&quot;苹果估值偏高→继续卖call管理持仓&quot;逻辑；该句来自媒体二手整理，同篇梳理含未来日期内容、时间线混乱，确切时间未能在公开原帖核实，仅供参考。本周无真实买卖披露。</td><td><span class="tag tag-red">关键观点</span></td><td><a href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-15 12:37:33(媒体截图核实)</td><td>泡泡玛特：一个季度一个季度看你得多累啊？！</td><td>关键观点(泡泡玛特)：回应网友逐季度看多(四季度旺季/纽约旗舰店/美国门店63→113家/回购)。以&quot;逐季看你得多累&quot;表达长期主义、拒绝短期业绩追踪，未对基本面进一步表态，无买卖。</td><td><span class="tag tag-red">关键观点</span></td><td><a href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-15 12:35(媒体核实)</td><td>这么理解对吗？这种提问是会被muse屏蔽的。你需要的是自己想明白这个问题。</td><td>互动回复(方法论)：回应网友长篇自述&quot;商业模式=差异化能否长期维持&quot;。拒绝对概念做背书，强调&quot;自己想明白&quot;——与其一贯&quot;不替别人思考&quot;的沟通边界一致。</td><td><span class="tag tag-blue">互动回复</span></td><td><a href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-15 09:52:37(媒体截图核实)</td><td>【重磅澄清】我这里只是想说明卖put是怎么回事，没有我做了这个deal的意思，也没有任何觉得可以做这个deal的意思。</td><td>关键观点(英伟达/辟谣)：本周最重要信号。网传&quot;段永平卖出1000份NVDA 120美元put&quot;被他本人明确否认——卖put晒单仅为教学示例，不代表已下单、也不代表推荐。提醒不要把教学当真实交易或荐股。</td><td><span class="tag tag-red">关键观点</span></td><td><a href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-15 09:50(媒体核实)</td><td>泡泡玛特：聊天还能聊得过AI？</td><td>互动回复(泡泡玛特)：回应网友建议泡泡玛特开发&quot;能持续对话/记忆昨天&quot;的AI陪伴产品。以反问质疑人与AI聊天的价值，未给出投资立场，无买卖。</td><td><span class="tag tag-blue">互动回复</span></td><td><a href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-15 07:42(媒体截图核实)</td><td>晒英伟达卖put成交单+美债订单，问&quot;这个买入价是多少？&quot;，补充&quot;现在一年的t-bill是4.7%&quot;。</td><td>关键观点(英伟达/期权教学)：展示卖put+美债担保的&quot;带补贴限价买单&quot;结构(被行权净成本99.74→叠加美债利息约95.46美元/股)。但其09:52已明确澄清此为教学示例、非本人交易——投资者切勿据以为其建仓。</td><td><span class="tag tag-red">关键观点</span></td><td><a href="https://xueqiu.com/u/1247347556" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-14 06:17(媒体截图核实)</td><td>择偶：希望找到相处愉快、能deep talk又能一起吃喝玩乐、彼此尊重相互扶持的人；这个要求难度非常非常高！</td><td>生活帖：回应34岁女性网友&quot;做对的事与生育时间窗冲突&quot;之问。人生/择偶话题，与投资无关，全量保留。</td><td><span class="tag tag-green">生活帖</span></td><td><a href="https://xueqiu.com/1247347556/420876733" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-13 15:02</td><td>多爽啊，又可以再来一轮了！(回应&quot;NVDA居然回到这个价位附近了&quot;)</td><td>关键观点(英伟达)：对NVDA回到其关注价位的积极表态，暗示愿意在此价位再做一轮期权布局。但需结合12-15辟谣理解——表达意愿≠已实际下单。</td><td><span class="tag tag-red">关键观点</span></td><td><a href="https://xueqiu.com/1247347556/420849405" target="_blank" rel="noopener">链接</a></td></tr>
+<tr><td>2026-12-12 14:22</td><td>哈，一晃快两年了。重申NVDA 92.5成本/29.7%年回报逻辑，&quot;我对投资的期待值大概12-15%我就可以满意了&quot;。</td><td>关键观点(英伟达)：翻出两年前(2025-03)NVDA&quot;买正股+卖call&quot;旧帖复盘。92.5买入、120被call走、赚27.5/股(29.7%/年)。强调关键是92.5这个价格是否够便宜、取决于对生意的理解；并首次明确其投资回报期待值为12-15%/年。转66/评4。</td><td><span class="tag tag-red">关键观点</span></td><td><a href="https://xueqiu.com/1247347556/420804727" target="_blank" rel="noopener">链接</a></td></tr></tbody></table>
+
+<h2>六、风险提示</h2>
+<div class="panel">
+<ul>
+<li><b>不要把教学当交易：</b>12-15 的英伟达卖 put 已被本人明确否认是真实操作，更非荐股。媒体标题"段永平卖出 1000 份 NVDA put"属于误读，跟风者需自担风险。</li>
+<li><b>"意愿" ≠ "下单"：</b>12-12/12-13 对 NVDA 的积极表态只说明他愿意在该价位做期权，不构成其已建仓的证据，也不构成买入依据。</li>
+<li><b>期权策略有风险：</b>卖 put/call 在下跌或大涨时可能被行权接货/被 call 走，需理解生意与赔率，普通投资者不宜照搬。</li>
+<li><b>日期存疑条：</b>12-16 苹果发言来自媒体二手整理，同篇含未来日期内容，时间线混乱；已在正文与 CSV 明确标注"日期存疑"，不作核心信号。</li>
+<li><b>数据完整度：</b>本周本机三通道被 IP 级 TLS 拦截，数据来自 WebFetch + 多源媒体；12-17~12-19 公开归档未覆盖，可能存在遗漏。</li>
+<li>段永平发言多为极简短句，本监测全量保留、不设长文门槛；生活帖已标注。所有数据仅来自雪球公开主页与公开媒体，<b>不构成投资建议</b>。</li>
+</ul>
+</div>
+
+<div class="foot">本报告由「雪球大V跟踪」自动化任务生成 ｜ 配色遵循中国习惯：红=涨/积极信号，绿=跌/生活帖 ｜ 数据来源：雪球公开主页 API/WebFetch + 多源媒体交叉核实 ｜ 仅供研究学习，不构成任何投资建议</div>
+</div></body></html>

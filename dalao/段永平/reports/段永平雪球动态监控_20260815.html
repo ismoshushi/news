@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>段永平（大道无形我有型）雪球动态监控报告</title>
+<style>
+  :root{
+    --bg:#f7f8fa; --card:#ffffff; --ink:#1f2430; --sub:#6b7280; --line:#e5e7eb;
+    --red:#d03a2f; --red-bg:#fdecea; --green:#1f7a4d; --green-bg:#e8f5ee;
+    --amber:#b45309; --amber-bg:#fef3e2; --blue:#1d4ed8; --blue-bg:#e8effc;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--ink);font-family:'PingFang SC','Microsoft YaHei',-apple-system,sans-serif;line-height:1.75;padding:32px 16px;}
+  .wrap{max-width:880px;margin:0 auto;}
+  header.hero{background:linear-gradient(135deg,#101826 0%,#1d2c44 100%);color:#fff;border-radius:16px;padding:36px 40px;margin-bottom:28px;}
+  header.hero .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:2px 12px;border-radius:20px;font-size:12px;letter-spacing:1px;margin-bottom:14px;}
+  header.hero h1{font-size:26px;font-weight:700;margin-bottom:8px;}
+  header.hero .meta{font-size:13px;color:#c3cddd;display:flex;gap:18px;flex-wrap:wrap;margin-top:6px;}
+  header.hero .meta b{color:#fff;font-weight:600;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:20px;}
+  .card h2{font-size:17px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+  .card h2 .bar{width:4px;height:16px;background:var(--red);border-radius:2px;display:inline-block;}
+  .signal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;}
+  .signal{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fcfcfd;}
+  .signal .k{font-size:12px;color:var(--sub);}
+  .signal .v{font-size:15px;font-weight:600;margin-top:2px;}
+  .signal .v.red{color:var(--red);} .signal .v.green{color:var(--green);} .signal .v.amber{color:var(--amber);} .signal .v.blue{color:var(--blue);}
+  .timeline{position:relative;padding-left:26px;}
+  .timeline::before{content:'';position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line);}
+  .post{position:relative;margin-bottom:22px;}
+  .post::before{content:'';position:absolute;left:-26px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--red);border:3px solid var(--red-bg);}
+  .post .date{font-size:12px;color:var(--sub);font-weight:600;}
+  .post .ticker{display:inline-block;font-size:12px;font-weight:700;padding:1px 10px;border-radius:12px;margin:4px 8px 4px 0;}
+  .tk-red{background:var(--red-bg);color:var(--red);} .tk-green{background:var(--green-bg);color:var(--green);}
+  .tk-amber{background:var(--amber-bg);color:var(--amber);} .tk-blue{background:var(--blue-bg);color:var(--blue);} .tk-gray{background:#eef0f3;color:#374151;}
+  .post .quote{background:#f5f6f8;border-left:3px solid #cbd2dd;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;margin:8px 0;color:#2c3340;}
+  .post .analysis{font-size:13.5px;color:#3f4753;}
+  .post .analysis b{color:var(--ink);}
+  .post .stats{display:flex;gap:16px;margin-top:8px;font-size:12px;color:var(--sub);}
+  .post .stats span b{color:var(--ink);}
+  .flow{margin-top:14px;}
+  .flow .node{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#f5f6f8;border:1px dashed #cbd2dd;border-radius:10px;padding:12px 16px;font-size:13.5px;}
+  .flow .arrow{color:var(--sub);font-size:16px;}
+  .note{font-size:12.5px;color:var(--sub);margin-top:8px;}
+  footer{text-align:center;font-size:12px;color:#9aa1ac;margin-top:8px;}
+  .hl{background:linear-gradient(transparent 62%,#ffe08a 62%);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="tag">雪球大V跟踪 · 周度监控</span>
+  <h1>段永平（大道无形我有型）雪球动态</h1>
+  <div class="meta">
+    <span>用户ID：<b>1247347556</b></span>
+    <span>监控窗口：<b>2026-07-16 ~ 2026-08-15</b></span>
+    <span>原创发言：<b>8 条</b> + 今日互动 <b>19 条</b></span>
+    <span>粉丝：<b>154.8 万</b> · 关注：<b>183</b></span>
+    <span>生成时间：<b>2026-08-15（登录态完整数据）</b></span>
+  </div>
+</header>
+
+<div class="card">
+  <h2><span class="bar"></span>一、核心信号（30 天速览）</h2>
+  <div class="signal-grid">
+    <div class="signal"><div class="k">持仓迁移主线</div><div class="v red">神华 → 泡泡玛特</div></div>
+    <div class="signal"><div class="k">最新动作（8/15）</div><div class="v amber">美光被 Call 走，单轮赚 120+/股；卖 put 续收租</div></div>
+    <div class="signal"><div class="k">期权操作</div><div class="v blue">美光 put 已卖 1 年+（首次 300 多美元），权利金买泡泡玛特</div></div>
+    <div class="signal"><div class="k">立场表态</div><div class="v green">SpaceX「支持马斯克的梦想」</div></div>
+    <div class="signal"><div class="k">关注估值</div><div class="v blue">苹果 5 万亿市值「这是夹空吗」</div></div>
+    <div class="signal"><div class="k">生活/球类帖</div><div class="v">高尔夫、看球（3 条）</div></div>
+  </div>
+  <p class="note">注：段永平发言以极简短句为主，本报告按「顶流大V 全量保留」原则呈现，不做长文质量门槛过滤。</p>
+</div>
+
+<div class="card">
+  <h2><span class="bar"></span>账号画像（登录态解锁）<span style="font-size:12px;color:#1d4ed8;background:#e6eefc;padding:1px 10px;border-radius:12px;">新增</span></h2>
+  <div class="signal-grid">
+    <div class="signal"><div class="k">粉丝数</div><div class="v red">1,548,434（约 155 万）</div></div>
+    <div class="signal"><div class="k">关注数</div><div class="v blue">183 人</div></div>
+    <div class="signal"><div class="k">发帖设备</div><div class="v">iPad 为主</div></div>
+  </div>
+  <p style="font-size:13.5px;color:#3f4753;margin-top:10px;"><b>关注圈子画像：</b>以价值投资派为主——「闲来一坐s话投资」（张居营，《慢慢变富》，粉丝 68 万）、「庶人哑士」（13 万）、「巍巍昆仑侠」（11 万，职业投资人）、「RanRan」；以及<b>茅台产业链</b>账号（「茅粉事务所」、茅台经销商「川糖周掌门」）；另有公益账号（六和公益、益微青年）。关注名单与其"买公司、看现金流、长期主义"的投资理念高度一致，茅台经销商被关注与其重仓茅台逻辑呼应。</p>
+</div>
+
+<div class="card">
+  <h2><span class="bar"></span>二、今日互动增量（8/15 主页评论区）<span style="font-size:12px;color:#b45309;background:#fef3e2;padding:1px 10px;border-radius:12px;">新抓取</span></h2>
+  <p style="font-size:13.5px;color:#3f4753;margin-bottom:12px;">数据通道：本次已通过<b>登录态</b>抓取完整时间线（59 条，含真实点赞/评论/转发计数），互动数据为权威值。8/15 上午发布美光帖后，段永平在评论区集中回复，披露了大量此前未公开的操作细节——以下按信息价值排序：</p>
+
+  <div class="post">
+    <div class="date">08-15 · 回复 @蓝夕心痕（重磅）</div>
+    <div><span class="ticker tk-blue">美光 put 策略首次完整披露</span></div>
+    <div class="quote">"存储一时半会缓不了，卖点put赚点钱买泡泡玛特哈。其实我卖MU的put已经有一年多了，第一次卖的时候还在300多。有过一次被put进来的经历，我还卖了一个call，今天也被call走了。那一单来回拉抽屉赚了120+/股。"</div>
+    <div class="analysis"><b>解读（今日最有价值的一条）：</b>他的美光期权打法首次完整公开——① 卖 put 已持续 <b>一年以上</b>，首次卖出时股价还在 300 多美元；② 中途有过一次<b>被行权买入（put in）</b>的经历；③ 被 put 进来后他卖出 call，<b>今天（8/15）这单 call 到期被 call 走</b>，即完成一轮"低价买入→高价卖出"；④ 这一轮"拉抽屉"每股净赚 <b>120+ 美元</b>。同时"卖 put 赚的钱买泡泡玛特"再次印证调仓主线。</div>
+  </div>
+
+  <div class="post">
+    <div class="date">08-15 · 回复 @喵芬奇白衣</div>
+    <div><span class="ticker tk-red">泡泡玛特护城河：不是盲盒</span></div>
+    <div class="quote">"功能性强的东西大概是不能用盲盒的，贵的东西应该也不行。泡泡玛特厉害的原因不是因为盲盒。市场上那么多卖盲盒的，有几个火的？"</div>
+    <div class="analysis"><b>解读：</b>他明确区分"盲盒（销售形式）"与"IP 情绪价值（生意本质）"。功能性商品、高价商品不适合盲盒模式，泡泡玛特的壁垒在于 IP 带来的情感消费，而非盲盒机制本身——这是他对泡泡玛特投资逻辑的又一次正面阐述。</div>
+  </div>
+
+  <div class="post">
+    <div class="date">08-15 · 回复 @唯有本分才能心安</div>
+    <div><span class="ticker tk-red">泡泡玛特"难理解"论</span></div>
+    <div class="quote">"泡泡玛特的生意其实是非常难理解的。我能突然get到这个点和我30多年前就开始玩游戏有很大关系。我觉得大多数人是很难理解这个生意的，但这不影响该喜欢泡泡玛特产品的人们继续喜欢他们的产品。"</div>
+    <div class="analysis"><b>解读：</b>承认这是能力圈边缘的"直觉型"判断，理解门槛与游戏/二次元文化经历强相关。也暗示市场对泡泡玛特的<b>分歧会长期存在</b>——分歧本身正是他拿到好价格的前提。</div>
+  </div>
+
+  <div class="post">
+    <div class="date">08-15 · 回复 @木棉花12345 / @无形之中222</div>
+    <div><span class="ticker tk-amber">茅台：系列酒下滑 = 主动停搭售</span></div>
+    <div class="quote">"我猜这个说明茅台开始不搭配系列酒了吧？这是个非常理智的选择，长期有利于健康。" / "市场化长期来讲是最理性的。"</div>
+    <div class="analysis"><b>解读：</b>针对茅台半年报"系列酒营收大幅下滑、非标价格下跌"的讨论，他判断这是<b>主动停止捆绑搭售</b>的结果，认为对品牌与价格体系长期有利——延续"i茅台会再造一个茅台""茅台就是那个53度飞天"的旧话。属防守性持仓的表态，无加仓信号。</div>
+  </div>
+
+  <p class="note" style="margin-top:10px;">其余 15 条互动为生活/幽默类（育儿、高尔夫、年化 20% 段子、"你可以写书了"、网易旧事、"拿住了才算"、"什么眼神"等），已全部录入互动 CSV，不逐一展开。完整 19 条见 <code>out\段永平_互动发言_20260815.csv</code>。</p>
+</div>
+
+<div class="card">
+  <h2><span class="bar"></span>三、持仓迁移逻辑链</h2>
+  <div class="flow">
+    <div class="node">
+      <span>5 月：<b>清仓神华</b>（持仓 10 年的煤炭龙头）</span>
+      <span class="arrow">→</span>
+      <span>全部换入 <b>泡泡玛特</b></span>
+      <span class="arrow">→</span>
+      <span>7 月：苹果高位<b>加卖 Call</b></span>
+      <span class="arrow">→</span>
+      <span>权利金继续<b>买入泡泡玛特</b></span>
+    </div>
+  </div>
+  <p class="note">判断：这是一条清晰的「<span class="hl">旧世界资产 → 新消费/IP 资产</span>」迁移线。段永平对泡泡玛特的仓位不是试探，而是持续加码；对苹果则在高位用期权锁定收益、滚动收租。</p>
+</div>
+
+<div class="card">
+  <h2><span class="bar"></span>四、发言时间线（近 30 天，按时间倒序）</h2>
+  <div class="timeline">
+
+    <div class="post">
+      <div class="date">08-15 07:31 · 美光科技</div>
+      <div><span class="ticker tk-blue">$美光科技(MU)$</span></div>
+      <div class="quote">"又到期了。一个月超过10%的premium，保险公司的生意不错哈。"</div>
+      <div class="analysis"><b>解读：</b>美光卖权（Covered Call）到期收割，一个月权利金收益率 &gt;10%，自比"保险公司收保费"。说明他对美光短期不追涨、用备兑策略在强周期股上赚时间价值。<b>注意：</b>这不等同于看多美光股价，而是"高波动+高权利金"环境下的卖方策略。<b>当日评论区补充（见第二节）：</b>这单正是此前被 put 进来后卖出的 call，今日到期被 call 走，来回每股赚 120+ 美元。</div>
+      <div class="stats"><span>👍 <b>412</b></span><span>💬 <b>2</b></span><span>🔁 <b>50</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">08-06 16:52 · 泡泡玛特</div>
+      <div><span class="ticker tk-red">$泡泡玛特(09992)$</span></div>
+      <div class="quote">"今年一月到期的那天，我是看涨还是看空还是减持？7个月赚了20%+，满意否？一切实际上在下单的时候就已经决定了！"</div>
+      <div class="analysis"><b>解读：</b>泡泡玛特期权 7 个月获利 20%+。他强调「一切在下单时就已决定」——即决策前置、买点决定盈亏，回应外界对他"看多看空"的猜测。隐含信息：<b>这笔泡泡玛特仓位他不但没走，还在用期权策略增强收益</b>。</div>
+      <div class="stats"><span>👍 <b>964</b></span><span>💬 <b>1</b></span><span>🔁 <b>45</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">08-06 01:42 · SpaceX</div>
+      <div><span class="ticker tk-amber">$SpaceX(SPCX)$</span></div>
+      <div class="quote">"5个月超过20%了的权利金了。"</div>
+      <div class="analysis"><b>解读：</b>SpaceX 相关期权 5 个月权利金累计 20%+。延续"卖权收租"主线，对 SpaceX 是<strong>长期看好 + 用期权降低持仓成本</strong>的组合。</div>
+      <div class="stats"><span>👍 <b>693</b></span><span>💬 <b>0</b></span><span>🔁 <b>32</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">07-30 03:43 · 苹果（生活/高尔夫）</div>
+      <div><span class="ticker tk-gray">$苹果(AAPL)$</span></div>
+      <div class="quote">"过去12场球已经11场7字头了。昨天开局状态不好，想着很难再打7字头了……。"</div>
+      <div class="analysis"><b>解读：</b>纯高尔夫生活帖，但<strong>挂着苹果标签发球赛内容</strong>（苹果也是他的最大持仓之一），属于他典型的"生活+持仓"混搭风格，不构成投资信号。</div>
+      <div class="stats"><span>👍 <b>521</b></span><span>💬 <b>1</b></span><span>🔁 <b>3</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">07-30 01:35 · 苹果</div>
+      <div><span class="ticker tk-blue">$苹果(AAPL)$</span></div>
+      <div class="quote">"5万亿！这是夹空吗？"</div>
+      <div class="analysis"><b>解读：</b>苹果市值站上 5 万亿美元，他发问"这是夹空（做空）吗？"——更像是对市值里程碑的调侃式感叹（也可能是拼音输入"加仓"误打）。结合同日卖 Call 动作，<b>他对苹果当前价位态度偏谨慎，倾向兑现部分期权收益</b>。</div>
+      <div class="stats"><span>👍 <b>609</b></span><span>💬 <b>1</b></span><span>🔁 <b>27</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">07-24 00:49 · SpaceX</div>
+      <div><span class="ticker tk-amber">$SpaceX(SPCX)$</span></div>
+      <div class="quote">"支持一下马斯克的梦想[笑]"</div>
+      <div class="analysis"><b>解读：</b>对马斯克/SpaceX 的公开表态支持。结合 6 月那篇长帖（"SpaceX 一年赚 1500 亿则 3 万亿市值不离谱，这可能不是 bubble"），他对 SpaceX 的<strong>长期看好是一贯的</strong>，且已真金白银参与。</div>
+      <div class="stats"><span>👍 <b>1390</b></span><span>💬 <b>11</b></span><span>🔁 <b>109</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">07-20 01:38 · 泡泡玛特（生活帖）</div>
+      <div><span class="ticker tk-red">$泡泡玛特(09992)$</span></div>
+      <div class="quote">"看球啦！"</div>
+      <div class="analysis"><b>解读：</b>场边看球随手帖。互动 3917 赞为 30 天最高，体现关注度，但内容本身无投资增量信息。</div>
+      <div class="stats"><span>👍 <b>3917</b></span><span>💬 <b>14</b></span><span>🔁 <b>228</b></span></div>
+    </div>
+
+    <div class="post">
+      <div class="date">07-19 02:03 · 苹果 / 泡泡玛特</div>
+      <div><span class="ticker tk-blue">$苹果(AAPL)$</span><span class="ticker tk-red">$泡泡玛特(09992)$</span></div>
+      <div class="quote">"持有=买入， 这个价格拿住也不容易哈。我要多卖点call了。收的钱买点泡泡玛特。"</div>
+      <div class="analysis"><b>解读（本窗口最重要的一条）：</b>① 再次确认「持有=买入」的第一性原理（机会成本视角）；② 苹果当前价位"拿住不容易"——<b>他认可苹果但认为已不便宜</b>；③ 明确动作：<b>多卖苹果 Call 收权利金 → 换买泡泡玛特</b>。这是公开的调仓路径，验证了第二条的逻辑链。</div>
+      <div class="stats"><span>👍 <b>1142</b></span><span>💬 <b>0</b></span><span>🔁 <b>86</b></span></div>
+    </div>
+
+  </div>
+</div>
+
+<div class="card">
+  <h2><span class="bar"></span>五、监控要点与风险提示</h2>
+  <ul style="padding-left:20px;font-size:14px;color:#3f4753;">
+    <li><b>别把"卖权收权利金"误读成看多/看空信号：</b>段永平在美光、SpaceX、苹果上的期权动作是"高波动环境下的卖方策略"，本质是赚时间价值 + 降低持仓成本，不等于他对股价短期方向有判断。</li>
+    <li><b>泡泡玛特是当前最值得跟踪的仓位：</b>从"看不懂"（2025 年）到清仓神华换入、持续加码、期权增强——态度转变有完整可回溯链条，任何新的减持/看空言论都将是重大信号。</li>
+    <li><b>苹果 5 万亿：</b>若后续出现"苹果卖 Call 规模明显加大"或"不再续期"言论，说明他在做实质减仓，值得警惕。</li>
+    <li><b>生活帖占比较高：</b>30 天 8 条原创中 3 条为高尔夫/看球内容，监控时应与投资帖区分，避免噪音放大。</li>
+    <li><b>数据源说明（8/15 15:20 最终版）：</b>已通过用户提供的雪球登录 Cookie 抓取完整时间线（`statuses/user_timeline.json` 多页，共 59 条），点赞/评论/转发为权威值。注意：该 API 的 `count` 参数上限为 20（≥30 触发风控返回 10022），单页 20 条即可翻到全部。评论区互动以主页 HTML 为准。此登录凭证仅在本次对话内使用，请留意到期后作废。</li>
+    <li><b>风险声明：</b>本报告仅为公开言论的信息整理，不构成投资建议；段永平操作以美元/港股为主，普通投资者不可简单照搬。</li>
+  </ul>
+</div>
+
+<footer>数据来源：雪球（xueqiu.com）登录态完整时间线（59 条）+ 主页互动 · 生成于 2026-08-15 15:25 · © 雪球大V跟踪（投资实战派Alpha hub 成员）</footer>
+</div>
+</body>
+</html>
